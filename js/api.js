@@ -1,4 +1,4 @@
-const SERVER_URL = 'https://29.javascript.htmlacademy.pro/kekstagram';
+﻿const SERVER_URL = 'https://29.javascript.htmlacademy.pro/kekstagram';
 
 const checkResponse = (response) => {
   if (!response.ok) {
@@ -14,7 +14,7 @@ const getData = () =>
     .then((response) => response.json());
 
 const sendData = (body) =>
-  fetch(SERVER_URL, {
+  fetch(`${SERVER_URL}/`, {
     method: 'POST',
     body,
   })
